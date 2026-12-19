@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# editor / tooling
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# logs
+*.log

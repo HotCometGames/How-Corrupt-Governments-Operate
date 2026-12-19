@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Seal of the National Archive of the Republic of Meridia">
+  <defs>
+    <path id="sealArcTop" d="M 38.86,98.26 A 84,84 0 0 1 201.14,98.26" />
+    <path id="sealArcBottom" d="M 41.76,140.97 A 81,81 0 0 0 198.24,140.97" />
+    <radialGradient id="wax" cx="42%" cy="36%" r="72%">
+      <stop offset="0%" stop-color="#ad3a33"/>
+      <stop offset="52%" stop-color="#7c1d1d"/>
+      <stop offset="100%" stop-color="#4d0f0f"/>
+    </radialGradient>
+    <radialGradient id="waxSheen" cx="34%" cy="26%" r="58%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- wax disc -->
+  <circle cx="120" cy="120" r="116" fill="url(#wax)"/>
+  <circle cx="120" cy="120" r="116" fill="url(#waxSheen)"/>
+  <circle cx="120" cy="120" r="116" fill="none" stroke="#3f0b0b" stroke-width="2"/>
+
+  <!-- rings -->
+  <circle cx="120" cy="120" r="106" fill="none" stroke="#e7c9a0" stroke-width="1.5" opacity="0.55"/>
+  <circle cx="120" cy="120" r="97" fill="none" stroke="#e7c9a0" stroke-width="1" opacity="0.45"/>
+  <circle cx="120" cy="120" r="69" fill="none" stroke="#e7c9a0" stroke-width="0.9" opacity="0.3"/>
+
+  <!-- circular lettering -->
+  <text font-family="Georgia, 'Times New Roman', Times, serif" font-size="13.2" letter-spacing="1.5" fill="#f3ddb6">
+    <textPath href="#sealArcTop" startOffset="50%" text-anchor="middle">REPUBLIC OF MERIDIA</textPath>
+  </text>
+  <text font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" letter-spacing="1.7" fill="#f3ddb6" opacity="0.9">
+    <textPath href="#sealArcBottom" startOffset="50%" text-anchor="middle">NATIONAL ARCHIVE · 1912</textPath>
+  </text>
+
+  <!-- torch of the archive -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M120 58 C 127 67.5 131 75.5 127.5 84.5 C 125 90.5 115 90.5 112.5 84.5 C 109 75.5 113 67.5 120 58 Z" fill="#f0d7ad"/>
+    <path d="M120 69.5 C 123.6 75.5 124.6 80.5 122.6 84 C 121.4 86 118.6 86 117.4 84 C 115.4 80.5 116.4 75.5 120 69.5 Z" fill="#7c1d1d"/>
+    <g fill="none" stroke="#f0d7ad" opacity="0.92">
+      <path d="M103 95 H137" stroke-width="2.6"/>
+      <path d="M106.5 95 L 111 107.5 H 129 L 133.5 95 Z" stroke-width="1.7"/>
+      <path d="M120 107.5 V 145" stroke-width="2.6"/>
+      <path d="M112 145.5 H 128" stroke-width="1.7"/>
+      <path d="M108 152 H 132" stroke-width="2.6"/>
+      <path d="M113 158 H 127" stroke-width="1.7"/>
+    </g>
+  </g>
+
+  <!-- flanking stars -->
+  <g fill="#f0d7ad" opacity="0.75">
+    <path d="M82 112.5 l1.9 5.6 5.6 1.9 -5.6 1.9 -1.9 5.6 -1.9 -5.6 -5.6 -1.9 5.6 -1.9 Z"/>
+    <path d="M158 112.5 l1.9 5.6 5.6 1.9 -5.6 1.9 -1.9 5.6 -1.9 -5.6 -5.6 -1.9 5.6 -1.9 Z"/>
+  </g>
+</svg>
