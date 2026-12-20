@@ -2824,10 +2824,10 @@ body.is-dragging-token { cursor: grabbing; -webkit-user-select: none; user-selec
 /* -------------------------- reveal + fallbacks --------------------------- */
 html.cine-anim [data-cine-reveal] {
   opacity: 0;
-  transform: translateY(22px);
+  transform: translateY(14px);
   transition:
-    opacity .8s ease,
-    transform .8s cubic-bezier(.22,.61,.36,1);
+    opacity .4s ease,
+    transform .45s cubic-bezier(.22,.61,.36,1);
   transition-delay: var(--rd, 0ms);
 }
 html.cine-anim [data-cine-reveal].is-seen {

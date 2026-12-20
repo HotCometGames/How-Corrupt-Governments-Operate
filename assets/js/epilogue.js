@@ -18,21 +18,25 @@
   } else {
     try {
       // Stagger each scene's reveal slightly, so a scene arrives like a sequence
-      // of shots rather than all at once. Hero and end card included.
+      // of shots rather than all at once. Hero and end card included. Keep the
+      // stagger short so text never feels like it is waiting on an animation.
       document.querySelectorAll(".cine-hero, .cine-scene, .cine-end").forEach(function (scene) {
         var items = Array.prototype.slice.call(scene.querySelectorAll("[data-cine-reveal]"));
         items.forEach(function (el, i) {
-          el.style.setProperty("--rd", Math.min(i * 80, 400) + "ms");
+          el.style.setProperty("--rd", Math.min(i * 35, 140) + "ms");
         });
       });
 
+      // Reveal as soon as an item is anywhere near the viewport: a little
+      // before it enters (bottom margin) and with no visibility threshold, so
+      // text in the lower half of the screen appears immediately.
       var io = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
           if (!entry.isIntersecting) return;
           entry.target.classList.add("is-seen");
           io.unobserve(entry.target);
         });
-      }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+      }, { threshold: 0, rootMargin: "0px 0px 15% 0px" });
 
       reveals.forEach(function (el) { io.observe(el); });
       // Only mark ready once observation is actually armed. If anything above
